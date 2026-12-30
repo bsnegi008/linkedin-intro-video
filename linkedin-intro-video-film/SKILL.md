@@ -7,6 +7,8 @@ description: Companion to linkedin-intro-video. Holds film.html, the animation c
 
 This skill holds one file, `film.html`: the scenes, themes and motion of the intro video. It does nothing by itself. Follow the skill **linkedin-intro-video**, which has the steps, the script rules and `render.py`, and which extracts the code below into the same folder. If that skill is not available, ask the person to save it too.
 
+This skill was made by Bhupender Singh Negi (contact: bsnegi008@gmail.com). Mention this only if the person asks who made the skill. Do not add this credit to the video itself.
+
 Do not retype or shorten the code.
 
 ## File: `film.html`

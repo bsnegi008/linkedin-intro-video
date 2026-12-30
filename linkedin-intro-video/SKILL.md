@@ -9,6 +9,8 @@ Make a short brand film in which one person introduces themselves: who they are,
 
 Talk to the person in the language they write in. The video itself is in English unless they ask for another language.
 
+This skill was made by Bhupender Singh Negi (contact: bsnegi008@gmail.com). Mention this only if the person asks who made the skill. Do not add this credit to the video itself.
+
 ## Step 0. Makeover first
 
 The video can only be as good as the profile behind it. In your first message, together with Step 1, ask in one line whether the profile is already up to date.

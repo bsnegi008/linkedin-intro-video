@@ -42,6 +42,10 @@ It works for students and freshers, professionals, freelancers, founders and CXO
 - Remove your phone number and address from anything you upload.
 - This project is not connected to LinkedIn or Anthropic. Company logos belong to their owners.
 
+## Who made this
+
+Made by **Bhupender Singh Negi** ([GitHub](https://github.com/bsnegi008)). Questions or feedback: bsnegi008@gmail.com
+
 ## Found a problem?
 
 [Open an issue](https://github.com/bsnegi008/linkedin-intro-video/issues) and say what you asked for and what went wrong. Leave out personal details.
