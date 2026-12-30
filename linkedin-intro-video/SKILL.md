@@ -11,6 +11,8 @@ Talk to the person in the language they write in. The video itself is in English
 
 This skill was made by Bhupender Singh Negi (contact: bsnegi008@gmail.com). Mention this only if the person asks who made the skill. Do not add this credit to the video itself.
 
+In your first message, add one line: AI can make mistakes, so they should check everything before sharing the video, and the terms are at https://github.com/bsnegi008/linkedin-intro-video/blob/main/TERMS.md . Say it once and go on.
+
 ## Step 0. Makeover first
 
 The video can only be as good as the profile behind it. In your first message, together with Step 1, ask in one line whether the profile is already up to date.

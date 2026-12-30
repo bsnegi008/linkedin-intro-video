@@ -2,6 +2,8 @@
 
 A free skill for Claude. Give it your LinkedIn profile as a PDF and one photo, and it makes a 40 to 58 second animated video in which you introduce yourself: your story, your best results, the companies you worked with, and how to reach you.
 
+> **Before you use it, please read the [Terms and Disclaimer](TERMS.md).** In short: AI can make mistakes, so check everything before you share it. There are no guarantees. This project is not a partner of LinkedIn or any other company. I do not receive or collect your data, but Claude processes the files you upload, under Anthropic's terms.
+
 It comes in two parts, and you need both:
 
 1. **[Download part 1: the skill (ZIP)](https://github.com/bsnegi008/linkedin-intro-video/raw/main/linkedin-intro-video.zip)**
@@ -41,6 +43,7 @@ It works for students and freshers, professionals, freelancers, founders and CXO
 - Make a video only of yourself, or of someone who agreed to it.
 - Remove your phone number and address from anything you upload.
 - This project is not connected to LinkedIn or Anthropic. Company logos belong to their owners.
+- By using the skill you agree to the [Terms and Disclaimer](TERMS.md).
 
 ## Who made this
 
