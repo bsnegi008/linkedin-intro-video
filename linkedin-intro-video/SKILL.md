@@ -20,7 +20,7 @@ The video can only be as good as the profile behind it, so guide the person in t
 > Three steps to your intro video:
 > 1. **Update your LinkedIn first.** Check that your current company, role, headline and results are right, because the video uses them. This free skill does it with you: https://github.com/bsnegi008/linkedin-makeover . Already up to date? Skip this.
 > 2. **Upload a good professional photo here:** your face clearly visible, good light, nobody else in it.
-> 3. **Attach your profile as a PDF** (on your own profile: "Resources" or "More", then "Save to PDF"). Then I make the video.
+> 3. **Attach your profile as a PDF** (on your own profile: "Resources" or "More", then "Save to PDF"). If you like, add a screenshot of your Experience section, so I can use your companies' logos. Then I make the video.
 
 - **They want to update first:** if a skill called `linkedin-makeover` is available in this session, offer to run it now. Otherwise wait until they come back with the new PDF. Use the new headline, About, results and headshot for the video.
 - **It is up to date, or they want the video now:** go on. Every step can be skipped. Do not block them and do not suggest the makeover again.
@@ -119,7 +119,7 @@ A known logo says more than a sentence, so show the logo of **every** company in
 
 1. `"logo": "brand:google"` takes it from free brand libraries (several thousand brands, names in lower case without spaces, such as `brand:infosys`, `brand:microsoft`).
 2. `"logo": "site:company.com"` takes the real logo from the company's own website, or its icon if there is none. Find the address in the profile or with a web search, and check that it is the same company. If the network blocks the site, ask the person once to allow it (in Claude's cloud environment settings), naming the exact address, also when the logo file sits on another server. If the logo is not found, open the page yourself and look for the image file, also in the `src` of the header.
-3. A file, SVG or PNG, the largest there is: `"logo": "logos/company.png"`. A screenshot of the Experience section of their own profile is enough: crop the logo from it. Ask for this once, in the delivery message, only for logos you could not find.
+3. A file, SVG or PNG, the largest there is: `"logo": "logos/company.png"`. A screenshot of the Experience section of their own profile is enough: crop the logo from it. Company websites are often blocked in a cloud session, so the first message already offers this. If they did not send one, ask once more in the delivery message, only for logos you could not find.
 
 For "now", when the person works for themselves and has no logo, write `"logo": "photo"`: their own face goes on that card.
 
@@ -131,7 +131,7 @@ Use a logo only for a company the person really worked at or for, and say which 
 
 ## Step 3. Script
 
-The voice says "I". Short, spoken sentences, one idea each. Total 95 to 130 spoken words, which gives **40 to 58 seconds. Never over 60**; the renderer refuses to go past that.
+The voice says "I". Short, spoken sentences, one idea each. Total 95 to 120 spoken words, which gives **40 to 58 seconds. Never over 60**; the renderer refuses to go past that.
 
 | # | Scene | Seconds | Job |
 |---|---|---|---|
@@ -139,7 +139,7 @@ The voice says "I". Short, spoken sentences, one idea each. Total 95 to 130 spok
 | 2 | `hook` | 4-5 | Face, full name and what they are: "Hi, I'm ..., and I'm a product designer." On screen only a few words |
 | 3 | `profile` | 5-6 | Where they live, for how many years, in what field |
 | 4 | `journey` | 8-15 | Where they started, how they grew, what they do now. School and college for a fresher |
-| 5 | `numbers` or `work` | 8-13 | What came of it: the biggest true results. In `numbers` each one fills the screen alone while it is spoken, then all stand side by side. Give each its own short sentence |
+| 5 | `numbers` or `work` | 8-13 | What came of it: the biggest true results. In `numbers` each one fills the screen alone while it is spoken, then all stand side by side. Give each its own short sentence, and write exactly as many beats in `say` as there are items, with the first number in the first beat. An intro phrase as an extra beat leaves the screen empty |
 | 6 | `can` | 7-9 | "So today, I ...": 3 or 4 big verbs, one card each ("Research", "Design", "Build", "Launch") |
 | or | `about` | 5-7 | What they do and for whom, typed as one sentence. Use it instead of `can` when the work is one thing |
 | 7 | `skills` | 4-6 | Keywords light up while the voice sums up the person in one line |
@@ -236,7 +236,7 @@ This sample person is invented. Replace every word of it. More scenes, here for 
 
 - Each scene is spoken in one go, so `|` marks timing only. It adds no pause. Use commas and full stops for pauses.
 - AI, UX, UI, HR, iOS and other short forms of 2 or 3 capitals are spelled out letter by letter by themselves. For a short form that is said as a word, write `[SaaS=sass]`.
-- **Names of people, places and companies are where a voice goes wrong.** Give each unusual one its sound: `[Negi=/nˈeːɡiː/]`, `[Gurugram=/ɡˈʊɾʊɡɾˌɑːm/]`, `[Bhupender=/bʰuːpˈeːndəɾ/]`. The caption shows the first part, the voice reads the second. Phonemes between slashes are exact. For an Indian name, take them from the name in its own script: `python3 -c "from phonemizer.backend import EspeakBackend as E; print(E('hi', with_stress=True).phonemize(['नेगी']))"`, and drop the nasal marks (write `h` for `ɦ`). A plain respelling such as `[Asha=Ah-sha]` also works but is less safe: "Naygee" comes out as "nay-jee".
+- **Names of people, places and companies are where a voice goes wrong.** Give each unusual one its sound: `[Negi=/nˈeːɡiː/]`, `[Gurugram=/ɡˈʊɾʊɡɾˌɑːm/]`, `[Bhupender=/bhuːpˈeːndəɾ/]`. The caption shows the first part, the voice reads the second. Phonemes between slashes are exact. For an Indian name, take them from the name in its own script: `python3 -c "from phonemizer.backend import EspeakBackend as E; print(E('hi', with_stress=True).phonemize(['नेगी']))"`, and drop the nasal marks (write `h` for `ɦ`, and `bh` for `bʰ`: with `bʰ`, "Bhupender" was heard as "Bunder"). Check every name with `--listen`. A plain respelling such as `[Asha=Ah-sha]` also works but is less safe: "Naygee" comes out as "nay-jee".
 - **Words with two sounds.** The past tense "led" is heard as "lad" or as the metal, so never use it: write "the [lead=/lˈiːd/] designer", "ran" or "headed". `--listen` prints `TWO SOUNDS: check "word"` for lead, use, live, read, resume, record, present and others, and a `SOUND` line with what is really spoken. Compare them. Verb "use" is `/jˈuːz/`, "live" as in "go live" is `/lˈaɪv/`, the document is `[resume=/ɹˈɛzəmeɪ/]`.
 - **Run `--listen` before every render** and compare each SCRIPT line with its HEARD line. A wrong common word, short form or number is a fault: change the wording or the phonemes and listen again. "With Outspark" was heard as "without Spark", so it became "At Outspark". Rare names may be spelled differently in HEARD; they pass if they sound the same when read aloud.
 - The voice (Kokoro, free, Apache 2.0) is synthetic and is not the person. Tell them so. Their own voice is always the most natural: offer them the script, one line per scene, to record on a phone, and save the recordings as `voice/1.mp3`, `voice/2.m4a`... Keep `say` identical to what they recorded, because it drives the captions and the timing.
@@ -267,6 +267,12 @@ Open `out/contact.jpg` and 2 or 3 full-size frames. Fix, and look again, until a
 If a text is too long, cut words. Do not shrink the design. After the render, pull a frame from the start, middle and end, and check that there is an audio stream. Ask the person to listen for how their name is pronounced.
 
 ## Step 6. Deliver
+
+`out/intro.mp4` can be about 45 MB, which is slow to open on a phone and may not show in the chat. Make a smaller copy, look at a few frames of it, and send that one (about 13 MB for 58 seconds):
+
+```bash
+ffmpeg -y -v error -i out/intro.mp4 -c:v libx264 -preset medium -b:v 1700k -maxrate 3500k -bufsize 7000k -c:a aac -b:a 160k -movflags +faststart out/intro-small.mp4
+```
 
 Send the MP4 with one short message: the length, anything they must confirm, and that the voice is synthetic if it is. Ask once for 2 or 3 screenshots of real work, if the film would gain from them. Offer one follow-up, such as a 4:5 version for the feed or a version with their own voice. Suggest where to use it: in the Featured section, as a post, or in a message to a recruiter together with the resume, not instead of it. Do not post or send anything for them.
 
