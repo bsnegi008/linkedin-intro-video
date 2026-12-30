@@ -25,18 +25,18 @@ It works for students and freshers, professionals, freelancers, founders and CXO
    - In Claude, open Settings, then Capabilities, and turn on "Code execution and file creation" (it may be called "Create and edit files").
    - Open [Plugins](https://claude.ai/plugins), click Add, then "Upload plugin", and choose the first ZIP. Do the same with the second. If your sidebar shows "Customize" instead, go to Customize, then Skills, click +, "Create skill", then "Upload a skill".
    - Stuck? See [Anthropic's guide](https://support.claude.com/en/articles/12512180).
-2. **Give Claude your profile.** On a computer, open your LinkedIn profile and choose "Save to PDF". Attach the PDF.
-3. **Add your photo.** Upload a clear photo of your head and shoulders, and the video uses that one. If you have none, send a screenshot of your LinkedIn photo instead. Claude cannot take it from your profile link, because LinkedIn does not allow that.
-4. **Ask for the video**, in any language. For example:
+2. **Update your LinkedIn first.** Check that your current company, role, headline and results are right, because the video uses them. The free [LinkedIn Makeover skill](https://github.com/bsnegi008/linkedin-makeover) helps you do it. Skip this if your profile is up to date.
+3. **Give Claude your profile.** On a computer, open your LinkedIn profile and choose "Save to PDF". Attach the PDF.
+4. **Add your photo.** Upload a clear, professional photo of your head and shoulders, and the video uses that one. If you have none, send a screenshot of your LinkedIn photo instead. Claude cannot take it from your profile link, because LinkedIn does not allow that.
+5. **Ask for the video**, in any language. For example:
    > Make my LinkedIn intro video. Female voice.
-5. **Check every fact, number and logo**, and listen to how your name is said. Ask Claude to change what is not right.
-6. **Post it yourself**, in your Featured section, as a post, or in a message. The skill does not log in to LinkedIn or post anything.
+6. **Check every fact, number and logo**, and listen to how your name is said. Ask Claude to change what is not right.
+7. **Post it yourself**, in your Featured section, as a post, or in a message. The skill does not log in to LinkedIn or post anything.
 
 **Using Claude Code?** Copy the `linkedin-intro-video` and `linkedin-intro-video-film` folders into `~/.claude/skills/`.
 
 ## Good to know
 
-- A better profile makes a better video. The free [LinkedIn Makeover skill](https://github.com/bsnegi008/linkedin-makeover) can fix the profile first.
 - Making the video takes several minutes and uses a good part of a free plan's limit.
 - Claude has to download the voice and other tools while it works. If your Claude settings block that, it will tell you what it could not get.
 - The built-in voice is computer-made. It is not your voice.

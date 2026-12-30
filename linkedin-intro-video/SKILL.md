@@ -13,16 +13,22 @@ This skill was made by Bhupender Singh Negi (contact: bsnegi008@gmail.com). Ment
 
 In your first message, add one line: AI can make mistakes, so they should check everything before sharing the video, and the terms are at https://github.com/bsnegi008/linkedin-intro-video/blob/main/TERMS.md . Say it once and go on.
 
-## Step 0. Makeover first
+## Step 0. The first message: profile, photo, video
 
-The video can only be as good as the profile behind it. In your first message, together with Step 1, ask in one line whether the profile is already up to date.
+The video can only be as good as the profile behind it, so guide the person in this order: update the profile, upload a photo, get the video. Put all of it in one short first message, in their language, and leave out what they already gave you. For example:
 
-- **Not yet:** recommend the free LinkedIn Makeover skill first: https://github.com/bsnegi008/linkedin-makeover . If a skill called `linkedin-makeover` is available in this session, offer to run it now. After the makeover, use the new headline, About, results and headshot for the video.
-- **Already done, or they want the video now:** go on. Do not block them and do not ask again.
+> Three steps to your intro video:
+> 1. **Update your LinkedIn first.** Check that your current company, role, headline and results are right, because the video uses them. This free skill does it with you: https://github.com/bsnegi008/linkedin-makeover . Already up to date? Skip this.
+> 2. **Upload a good professional photo here:** your face clearly visible, good light, nobody else in it.
+> 3. **Attach your profile as a PDF** (on your own profile: "Resources" or "More", then "Save to PDF"). Then I make the video.
+
+- **They want to update first:** if a skill called `linkedin-makeover` is available in this session, offer to run it now. Otherwise wait until they come back with the new PDF. Use the new headline, About, results and headshot for the video.
+- **It is up to date, or they want the video now:** go on. Every step can be skipped. Do not block them and do not suggest the makeover again.
+- **If the PDF shows something that looks out of date,** such as a role that has ended but says "Present", or no current role, name it in one line and ask what is right. Use their answer in the video.
 
 ## Step 1. Two files, then work
 
-The person gives two things and gets a film. Send one short message that asks for whatever is missing:
+The person gives two things and gets a film. The first message asks for both. What must be there:
 
 1. **The profile as a PDF** (or pasted text).
 2. **One clear photo**, head and shoulders, 800 px or larger if they have it. 400 px still works. If they have none to upload, their LinkedIn photo is used instead (see "Which photo").
@@ -38,8 +44,8 @@ That is all. Do not send a questionnaire. Work out the story, the numbers, the k
 **Which photo.** Take the first one that exists, in this order:
 
 1. **A photo the person uploaded in Claude,** in this chat or as a project file for this video. It always wins, also when you have their LinkedIn photo too. Do not swap it for another one, even if the other is larger. If it is small or unclear, use it and say in the delivery message that a larger one would look better. If they uploaded several, use the one they name, otherwise the clearest one of them alone, and say which you took. A screenshot of a profile page, a logo or a work sample is not an uploaded photo.
-2. **Their LinkedIn photo,** when they uploaded none. You cannot fetch it yourself: LinkedIn does not let tools read its pages, and the PDF does not contain the photo. If they already sent a screenshot of their profile that shows it, crop it from there. Otherwise ask once: "Upload a photo here, or open your own LinkedIn profile, take a screenshot of your photo and send it. I'll use that one."
-3. **No photo at all:** the film shows their initials, and it still works. Say that a photo can be added later.
+2. **Their LinkedIn photo,** when they uploaded none. You cannot fetch it yourself: LinkedIn does not let tools read its pages, and the PDF does not contain the photo. If they already sent a screenshot of their profile that shows it, crop it from there. Otherwise ask for a photo again, kindly and once: "The video looks much better with your face in it. Please upload a clear, professional photo here. If you don't have one, open your own LinkedIn profile, take a screenshot of your photo and send that." Work on the script while you wait, and do not render before they answer.
+3. **No photo at all,** because they said they have none or want to go on without: the film shows their initials, and it still works. Say that a photo can be added later.
 
 Save the chosen picture as `photo.jpg` for Step 4. If they upload a photo after the film is made, replace `photo.jpg` with it and render again.
 
